@@ -1,0 +1,39 @@
+# Node / Frontend (root + nested)
+**/node_modules/
+node_modules/
+dist/
+build/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python / Backend
+**/venv/
+venv/
+env/
+.venv/
+**/__pycache__/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.development
+.env.production
+.env.*
+!.env.example
+
+# IDE / OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs & Temp
+*.log
+*.sqlite3
