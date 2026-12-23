@@ -157,4 +157,4 @@ npm run dev
 ## Contributors
 - **Adityavardhan Gavande** ([@Adityavardhan-Gavande](https://github.com/Adityavardhan-Gavande))
 - **Atharv Sonavane** ([@atharv-sonavane-97](https://github.com/atharv-sonavane-97))
-- **Atharva Gurunath Zunjarrao** ([@zunjarraoatharva96-create](https://github.com/zunjarraoatharva96-create))
+- **Atharva Zunjarrao** ([@zunjarraoatharva96-create](https://github.com/zunjarraoatharva96-create))
